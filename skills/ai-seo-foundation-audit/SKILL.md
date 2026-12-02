@@ -44,7 +44,7 @@ Keep a short state file per site: last run date, next due date (last run + 6 mon
 
 ## The 59 checks
 
-Mark each **Pass / Fix / N/A** with evidence, owner, effort (S/M/L) and priority (P1 = fix within 30 days). Tool names in `code` are from the free [AlchemyAgent](https://alchemyagent.ai) MCP server. Use your own equivalents if you prefer.
+Mark each **Pass / Fix / N/A** with evidence, owner, effort (S/M/L) and priority (P1 = fix within 30 days). Tool names in `code` are from the free [AlchemyAgent](https://alchemyagent.ai) MCP server. Use your own equivalents if you prefer. The Search Console, image, log, OpenStreetMap and mention tools (`gsc_*`, `image_audit`, `log_file_analysis`, `osm_listing`, `community_mentions`, `news_mentions`) run in the AlchemyAgent desktop bundle; with the hosted connector, use Search Console and your own tools for those rows.
 
 ### 1. Crawl, index and what bots receive
 | Check | How |
