@@ -13,6 +13,12 @@ cp -R ai-seo-skills/skills/<skill-name> ~/.claude/skills/
 
 ## Skills
 
+### AI search strategy
+| Skill | What it does |
+|---|---|
+| [ai-seo-foundation-audit](skills/ai-seo-foundation-audit) | The 59-check audit to run before any AI SEO content or prompt tracking: crawl and index, real-phone speed, content inventory, trust, entity and AI answers, pricing truth, people. Month one, then every 6 months. |
+| [ai-search-tam](skills/ai-search-tam) | Size the AI Search market from Search Console and keyword volumes: low/mid/high TAM, the share of demand AI answers first, impression share and an entity map. Includes a standard-library Python script. |
+
 ### AI search content
 | Skill | What it does |
 |---|---|
@@ -42,6 +48,8 @@ cp -R ai-seo-skills/skills/<skill-name> ~/.claude/skills/
 ## Credits
 
 - `aeo-content-optimizer` is adapted from [Nectiv's aeo-content-structure-optimizer](https://github.com/Nectiv-Digital/nectiv-claude-skills) (MIT, © 2026 Nectiv Digital). Its scripts and `references/evidence.md` are Nectiv's, unchanged; their license is in `skills/aeo-content-optimizer/LICENSE-nectiv`.
+- `ai-seo-foundation-audit` adapts Carl Hendy's "Do these before you track a single prompt" checklist (Audits.com / Salience.com, Dec 2026).
+- `ai-search-tam` adapts Mike King's AI Search TAM method (iPullRank, Dec 2026) to Search Console and keyword-tool data.
 - `agent-pass-titles` summarizes findings from Mike Taylor's agent citation tests (Every, Oct 2026).
 - Studies cited in the skills belong to their authors: Kevin Indig (Growth Memo), Chris Green, AirOps, Nectiv.
 
